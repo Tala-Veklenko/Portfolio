@@ -41,24 +41,6 @@ Januar 2025 - August 2025
 
 
 
-## 🎓 Courses & Practice
-
-**🔹 Playwright (Udemy)**
-- Certificate(link)
-  
-[View project](link)
-
-
-**🔹 SQL (Udemy)**
-- Certificate(link)
-
-[View SQL tasks](https://github.com/Tala-Veklenko/SQL_Practice.git)
-
-
-**🔹 JavaScript (Udemy)**
-- Certificate(link)
-
-[View JS practice](link)
 
 
 ---
@@ -66,8 +48,7 @@ Januar 2025 - August 2025
 ## 📁 Repository Structure
 
 ```bash
-qa-portfolio/
-├── projects/
+projects/
 │   ├── booking_crm/        # CRM system testing
 │   │   ├── README.md       # Project overview
 │   │   ├── test-cases/
@@ -86,12 +67,7 @@ qa-portfolio/
 │       ├── test-cases/
 │       ├── checklists/
 │       └── bug-reports/
-│
-├── practice/
-│   ├── playwright/         # UI automation practice
-│   ├── sql/                # DB queries practice
-│   └── javascript/         # JS fundamentals projects
-│
+|
 └── README.md
 
   
