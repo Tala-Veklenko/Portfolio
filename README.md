@@ -24,9 +24,9 @@ Tested a web-based CRM system with multi-role access (User / Admin / Operator) a
 **Artifacts:**
 - [About project]
 - 🧪 [Test Cases](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/Test-cases.md)
-- ✅ [Checklists](link)
+- ✅ [Checklists](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/Check-lists.md)
 - 🐞 [Bug Reports](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/BUG-reports.md)
-- 🔌 [Postman Collection (JSON)](link)
+- 🔌 [Postman Collection (JSON)](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/API/postman_collection.json)
 - 🧠 [Mind Map](link)
 - 🔄 [Flow Diagram (Login / Booking / Payment)](link)
 
