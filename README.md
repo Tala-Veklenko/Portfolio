@@ -51,21 +51,18 @@ Januar 2025 - August 2025
 ```bash
 projects/
 │   ├── booking_crm/        # CRM system testing
-│   │   ├── README.md       # Project overview
-│   │   ├── test-cases/
-│   │   ├── checklists/
-│   │   ├── bug-reports/
-│   │   ├── api/
-│   │   │   └── postman_collection.json
-│   │   ├── sql/
-│   │   │   └── queries.sql
-│   │   └── test-design/
-│   │       ├── mind-map.png
-│   │       └── flow-diagram.png
-│   │
-│   └── agape_website/      # Volunteer project
+│       ├── api/
+│       │   └── postman_collection.json
+|       ├── About Project.md
+│       ├── bug-reports.md
+│       ├── check-lists.md
+│       ├── test-cases.md
+│       ├── mind-map.png
+│       └── flow-diagram.png
+│   |
+│   └── agape_website/      # FE testing
 │       ├── README.md
-│       ├── test-cases/
+│       ├── test-cases.md
 │       ├── checklists/
 │       └── bug-reports/
 |
