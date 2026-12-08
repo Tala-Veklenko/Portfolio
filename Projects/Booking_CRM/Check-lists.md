@@ -1,7 +1,7 @@
 Check-list
 Tables with check-list created for CRM system testing.
 
-View on Google Sheets (https://docs.google.com/spreadsheets/d/1vbYPTVzxTJL1Brig7HpsYhQt8ZJvIdANVrXLFXsGUf8/edit?gid=1028431409#gid=1028431409)
+[View on Google Sheets](https://docs.google.com/spreadsheets/d/1vbYPTVzxTJL1Brig7HpsYhQt8ZJvIdANVrXLFXsGUf8/edit?gid=1028431409#gid=1028431409)
 
 The document is organized into separate sections:
 
