@@ -22,7 +22,7 @@ Tested a web-based CRM system with multi-role access (User / Admin / Operator) a
 - Performed regression testing  
 
 **Artifacts:**
-- [About project]
+- [About project](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/About%20Project)
 - 🧪 [Test Cases](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/Test-cases.md)
 - ✅ [Checklists](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/Check-lists.md)
 - 🐞 [Bug Reports](https://github.com/Tala-Veklenko/Portfolio/blob/main/Projects/Booking_CRM/BUG-reports.md)
