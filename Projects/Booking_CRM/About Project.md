@@ -14,11 +14,10 @@ This project demonstrates end-to-end manual testing of frontend and backend func
 ```
 Booking_CRM/
 │
-├── test-cases/
 ├── bug-reports/
-├── checklists/
+├── check-lists/
+├── test-cases/
 ├── API_Testing/
-├── Test_Design/
 ```
 
 
